@@ -1,25 +1,24 @@
 # RecyclerView 性能优化 Skill
 
-帮你定位 AndroidX RecyclerView 列表卡顿，在保留原有功能和交互的前提下修改代码，并用真机数据验证效果。
+帮你分析和优化 AndroidX RecyclerView 列表性能。列表出现卡顿时，可以用它定位原因。即使列表已经很流畅，也可以用它检查是否有多余的刷新或重复绑定。
 
-## 安装到项目
+## 安装
 
-将 [skill/SKILL.md](skill/SKILL.md) 复制到下表对应的文件夹，目录不存在时先创建。以下路径均相对于 Android 项目根目录。
+在 Android 项目根目录运行：
 
-| 工具 | 复制到 |
-|---|---|
-| Codex | `.agents/skills/recyclerview-performance/` |
-| Claude Code | `.claude/skills/recyclerview-performance/` |
-| Cursor | `.cursor/skills/recyclerview-performance/` |
+```bash
+npx skills add youlongsam/recyclerview-performance
+```
+
+支持 **Codex、Claude Code 和 Cursor**，按提示选择你使用的工具即可。运行命令需要 Node.js 22.20 或更高版本。[安装工具说明](https://github.com/vercel-labs/skills#install-a-skill)
 
 ## 使用
 
-在项目中新开 Agent 会话，直接说明哪个页面卡顿即可。
+在项目中新开一个 AI 会话，把下面的“首页列表”换成你想分析或优化的列表。
 
-| 工具 | 调用示例 |
+| 用途 | 提问示例 |
 |---|---|
-| Codex | `$recyclerview-performance 帮我优化首页列表卡顿` |
-| Claude Code | `/recyclerview-performance 帮我优化首页列表卡顿` |
-| Cursor | 输入 `/`，选择 `recyclerview-performance`，再输入“帮我优化首页列表卡顿”。 |
+| 分析列表性能 | 用 `recyclerview-performance` 帮我分析首页列表 |
+| 优化列表性能 | 用 `recyclerview-performance` 帮我优化首页列表 |
 
-如果只想排查原因，可以说“帮我检查首页列表卡顿，只分析”。只有源码时，AI 会指出可疑代码和复测方法，性能收益标为“待实测”。
+**分析**只读代码，给出结论和建议。**优化**会先分析，找到值得改的地方再修改代码，并验证原有功能和交互。有真机数据时，还会对比改前改后的性能。

@@ -1,6 +1,7 @@
 ---
 name: recyclerview-performance
-description: 诊断或优化 Android View 项目中 RecyclerView 的首屏、滚动和局部更新卡顿。根据适配器、布局与帧记录定位原因，给出可验证的改法。
+description: 分析和优化 AndroidX RecyclerView 列表性能。可排查首屏加载、滚动或局部刷新时的卡顿，也可主动检查重复绑定、多余刷新等开销。分析时只读代码并给出建议。优化时针对有证据的问题修改代码，验证原有功能和交互，并在有真机数据时对比改前改后的性能。
+license: MIT
 ---
 
 # RecyclerView 性能优化
