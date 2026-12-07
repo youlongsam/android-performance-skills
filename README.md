@@ -1,18 +1,20 @@
-# RecyclerView 性能优化 Skill
+# Android 性能优化 Skills
+
+适用于 Codex、Claude Code 和 Cursor。安装需要 Node.js 22.20 或更高版本。[安装工具说明](https://github.com/vercel-labs/skills#install-a-skill)
+
+## RecyclerView 性能优化
 
 帮你分析和优化 AndroidX RecyclerView 列表性能。列表出现卡顿时，可以用它定位原因。即使列表已经很流畅，也可以用它检查是否有多余的刷新或重复绑定。
 
-## 安装
+### 安装
 
-在 Android 项目根目录运行：
+在 Android 项目根目录运行以下命令，按提示选择你使用的工具。
 
 ```bash
-npx skills add youlongsam/recyclerview-performance
+npx skills add youlongsam/android-performance-skills --skill recyclerview-performance
 ```
 
-支持 **Codex、Claude Code 和 Cursor**，按提示选择你使用的工具即可。运行命令需要 Node.js 22.20 或更高版本。[安装工具说明](https://github.com/vercel-labs/skills#install-a-skill)
-
-## 使用
+### 使用
 
 在项目中新开一个 AI 会话，把下面的“首页列表”换成你想分析或优化的列表。
 
